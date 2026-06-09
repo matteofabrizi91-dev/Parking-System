@@ -1,0 +1,152 @@
+{
+    "Floor 0": {
+        "Price": 0,
+        "Slots": {
+            "1": {
+                "Status": "Employee",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Employee",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Employee",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Employee",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Employee",
+                "StartTime": null
+            }
+        }
+    },
+    "Floor 1": {
+        "Price": 5,
+        "Slots": {
+            "1": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Free",
+                "StartTime": null
+            }
+        }
+    },
+    "Floor 2": {
+        "Price": 4,
+        "Slots": {
+            "1": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Free",
+                "StartTime": null
+            }
+        }
+    },
+    "Floor 3": {
+        "Price": 3,
+        "Slots": {
+            "1": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Free",
+                "StartTime": null
+            }
+        }
+    },
+    "Floor 4": {
+        "Price": 2,
+        "Slots": {
+            "1": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Free",
+                "StartTime": null
+            }
+        }
+    },
+    "Floor 5": {
+        "Price": 1,
+        "Slots": {
+            "1": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "2": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "3": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "4": {
+                "Status": "Free",
+                "StartTime": null
+            },
+            "5": {
+                "Status": "Free",
+                "StartTime": null
+            }
+        }
+    }
+}
